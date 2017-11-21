@@ -1,5 +1,3 @@
-# Historia de las Bases de Datos
-# Historia de las Bases de Datos
 @elSharmaz nota tomada del curso de @platzi
 
 
