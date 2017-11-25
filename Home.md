@@ -1,6 +1,4 @@
-_elSharmaz_
-_14449 Puntos_
-_un mes_
+_@elSharmaz_
 
 # Ejemplos de uso de las Bases de Datos:
 
